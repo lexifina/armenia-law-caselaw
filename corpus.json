@@ -1,0 +1,11 @@
+{
+  "path": "armenia/national/caselaw",
+  "name": "Armenia: case law",
+  "language": "hy",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "am/national/caselaw",
+  "coverage": "7,243 decisions of the Court of Cassation and the Constitutional Court of Armenia, one file and one commit each, dated the day adopted",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
